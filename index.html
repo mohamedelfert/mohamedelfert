@@ -31,10 +31,10 @@
   <header class="header" id="top">
     <a class="wordmark" href="#top" aria-label="Mohamed Elfert, back to top"><span class="wordmark-mark">M<i></i></span><span class="wordmark-name">Mohamed Elfert</span></a>
     <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#expertise">Expertise</a>
       <a href="#experience">Experience</a>
-      <a href="#work">Work</a>
       <a href="#contact">Contact</a>
       <a class="nav-cv" href="assets/cv/Mohamed-Elfert-CV.pdf" download>Download CV</a>
     </nav>
@@ -78,9 +78,184 @@
       <div><b>CRM · Billing · APIs</b><span>Business systems</span></div>
     </div>
 
+    <!-- WORK -->
+    <section class="section container" id="work" aria-labelledby="work-title">
+      <p class="eyebrow reveal">01 — Selected work</p>
+      <div class="work-head">
+        <h2 id="work-title" class="display reveal">Real systems, <em>presented responsibly.</em></h2>
+        <p class="aside reveal">Company work is described at a high level to respect confidentiality. Screenshots show the current product interfaces; my role is backend development. Diagrams are illustrative.</p>
+      </div>
+
+      <!-- 8X Business: feature -->
+      <article class="project project-feature reveal" aria-labelledby="p-business" data-project>
+        <div class="project-text">
+          <div class="project-tags"><span class="pill pill-dark p-kind">Internal business platform</span><span class="pill pill-dark">Professional experience</span></div>
+          <h3 id="p-business" class="p-title">8X Business</h3>
+          <p>An internal platform that digitizes manual business processes and connects departments in one system. My work is backend development across subscription management, billing, customer health and reporting workflows.</p>
+          <ul class="dot-list"><li>Subscription lifecycle and renewals</li><li>Billing, invoices and payment tracking</li><li>Customer health and reporting</li></ul>
+          <div class="stack p-tags"><span>PHP</span><span>Laravel</span><span>Redis</span><span>Workflows</span></div>
+          <div class="detail" hidden>Backend development for an internal platform that digitizes manual business processes and connects Customer Success, Renewals, Help Desk, Sales, Accounting and Operations. My work spans subscription lifecycle management, invoices, payment tracking, customer health and reporting. The diagram is illustrative, not an internal architecture diagram.</div>
+          <div class="pcard-actions"><a class="text-link on-dark p-link" href="https://business.8worx.com/" target="_blank" rel="noreferrer">Visit business.8worx.com <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="dept-map" role="img" aria-label="Diagram: six departments (Customer Success, Renewals, Help Desk, Sales, Accounting, Operations) share one platform core covering subscriptions, billing, customer health and reporting">
+          <ul class="dept-list" aria-hidden="true">
+            <li>Customer Success</li><li>Renewals</li><li>Help Desk</li><li>Sales</li><li>Accounting</li><li>Operations</li>
+          </ul>
+          <div class="dept-core" aria-hidden="true"><b>Platform core</b><span>Subscriptions</span><span>Billing</span><span>Customer health</span><span>Reporting</span></div>
+        </div>
+      </article>
+
+      <div class="project-row">
+        <!-- 8X CRM -->
+        <article class="project project-crm reveal" aria-labelledby="p-crm" data-project data-images="assets/projects/crm-help.webp|assets/projects/crm-dashboard.webp" data-alts="8X CRM help center screen with search and support channels|8X CRM dashboard with a what's-new dialog and widgets (a colleague's name is blurred)">
+          <button class="shot shot-btn" type="button" data-open aria-label="View 8X CRM screenshots"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/projects/crm-help.webp" width="1400" height="687" loading="lazy" decoding="async" alt="8X CRM help center screen: search box, account team, email, phone and AI docs support cards"><span class="shot-more" aria-hidden="true">2 screenshots</span></button>
+          <div class="project-tags"><span class="pill p-kind">Company product</span><span class="pill">Professional experience</span></div>
+          <h3 id="p-crm" class="p-title">8X CRM</h3>
+          <p>A multi-tenant CRM product. I develop backend features and modules, APIs and business logic, and handle production support and customer-requested functionality.</p>
+          <ol class="module-index" aria-label="Areas I work on in 8X CRM">
+            <li><span>01</span>Custom Fields</li>
+            <li><span>02</span>REST APIs &amp; business logic</li>
+            <li><span>03</span>Role-based access control</li>
+            <li><span>04</span>Production support</li>
+          </ol>
+          <div class="stack p-tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>RBAC</span></div>
+          <div class="detail" hidden>At 8X CRM, I develop backend features, modules, APIs and business logic, investigate production issues, and deliver customer-requested functionality. My contributions include custom fields and role-based access control. Screenshots show the current product interface; my role is backend development.</div>
+          <div class="pcard-actions"><button class="text-link" type="button" data-open>Screenshots &amp; details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://8x.8xcrm.net/" target="_blank" rel="noreferrer">Visit 8x.8xcrm.net <span aria-hidden="true">↗</span></a></div>
+        </article>
+
+        <!-- MnHna -->
+        <article class="project project-mnhna reveal" aria-labelledby="p-mnhna" data-project data-images="assets/projects/mnhna-home.webp|assets/projects/mnhna-properties.webp|assets/projects/mnhna-partners.webp" data-alts="MnHna home page with property search and platform statistics|MnHna rental listings page with filters and property cards|MnHna development partners section">
+          <button class="shot shot-btn" type="button" data-open aria-label="View MnHna screenshots"><span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></span><img src="assets/projects/mnhna-home.webp" width="1400" height="687" loading="lazy" decoding="async" alt="MnHna home page: property search over a skyline hero, platform statistics and a developers banner"><span class="shot-more" aria-hidden="true">3 screenshots</span></button>
+          <div class="project-tags"><span class="pill p-kind">Historical project</span><span class="pill">Real-estate platform</span></div>
+          <h3 id="p-mnhna" class="p-title">MnHna</h3>
+          <p>Built the backend of a real-estate platform. The project was later continued by other developers.</p>
+          <dl class="contrib">
+            <div><dt>Data</dt><dd>Database schema design</dd></div>
+            <div><dt>Backend</dt><dd>Development, REST APIs, business logic</dd></div>
+            <div><dt>Delivery</dt><dd>Deployment</dd></div>
+          </dl>
+          <div class="stack p-tags"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST API</span></div>
+          <div class="detail" hidden>I built the original backend, designed the database schema, developed REST APIs and business logic, and handled deployment. The project was subsequently continued by other developers. These screenshots show the current platform, not a claim of sole ownership of its present implementation.</div>
+          <div class="pcard-actions"><button class="text-link" type="button" data-open>Screenshots &amp; details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://mnhna.com/home" target="_blank" rel="noreferrer">Visit mnhna.com <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+
+      <!-- More projects -->
+      <div class="more reveal">
+        <div class="more-head"><h3>More projects</h3><a class="text-link" href="https://github.com/mohamedelfert" target="_blank" rel="noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a></div>
+        <div class="chips" role="group" aria-label="Filter projects by category"><button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All <span>13</span></button><button class="chip" type="button" data-filter="Business systems" aria-pressed="false">Business systems <span>03</span></button><button class="chip" type="button" data-filter="Real estate" aria-pressed="false">Real estate <span>02</span></button><button class="chip" type="button" data-filter="Education" aria-pressed="false">Education <span>03</span></button><button class="chip" type="button" data-filter="Healthcare" aria-pressed="false">Healthcare <span>02</span></button><button class="chip" type="button" data-filter="Food &amp; commerce" aria-pressed="false">Food &amp; commerce <span>03</span></button></div>
+        <div class="more-grid" id="more-grid">
+          <article class="pcard" data-project data-cat="Real estate">
+            <div class="pcard-top"><span class="pill p-kind">Company project</span><span class="pcard-cat">Real estate</span></div>
+            <h4 class="p-title">Kayan</h4>
+            <p>A real-estate website backend built from the ground up, from database structure to implementation and deployment.</p>
+            <div class="stack p-tags"><span>PHP</span><span>Laravel</span><span>Database design</span><span>Deployment</span></div>
+            <div class="detail" hidden>At 8X CRM, I built the backend for Kayan, a real-estate website, from the ground up. My responsibilities covered database structure, backend implementation, and deployment. No project screenshots or public project URL are available.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="pcard" data-project data-cat="Education">
+            <div class="pcard-top"><span class="pill p-kind">Historical project</span><span class="pcard-cat">Education</span></div>
+            <h4 class="p-title">TasSystem</h4>
+            <p>Student–teacher session scheduling with calendar availability, booking approvals, commitment policies and PayTabs payments.</p>
+            <div class="stack p-tags"><span>Laravel</span><span>Scheduling</span><span>PayTabs</span></div>
+            <div class="detail" hidden>Developed and deployed while working remotely for 800 SAT in Jordan, May–September 2023. Teachers set availability and students request sessions within those slots. I implemented booking approval logic, penalties for declined sessions, and PayTabs integration for session payments and fines, working within an Agile/Scrum team.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://github.com/mohamedelfert/TasSystem" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pcard" data-project data-cat="Education">
+            <div class="pcard-top"><span class="pill p-kind">Historical project</span><span class="pcard-cat">Education</span></div>
+            <h4 class="p-title">800 SAT website</h4>
+            <p>A public-facing Laravel website with a content dashboard for articles, projects, FAQs, contact messages and site settings.</p>
+            <div class="stack p-tags"><span>Laravel</span><span>Content management</span><span>Permissions</span></div>
+            <div class="detail" hidden>The 800SAT repository contains a public frontend and an administrative content dashboard. Its documented scope covers articles, projects, FAQs, contacts, settings, roles and users. It is separate from TasSystem, the scheduling platform developed during my work at 800 SAT.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://github.com/mohamedelfert/800SAT" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pcard" data-project data-cat="Food &amp; commerce">
+            <div class="pcard-top"><span class="pill p-kind">Historical project</span><span class="pcard-cat">Food &amp; commerce</span></div>
+            <h4 class="p-title">Sofra</h4>
+            <p>A restaurant operations dashboard bringing restaurants, orders, offers, clients and transactions into one admin workspace.</p>
+            <div class="stack p-tags"><span>Laravel 7</span><span>REST APIs</span><span>Admin dashboard</span></div>
+            <div class="detail" hidden>Built during PHP and Laravel training at Ipda3 Tech. Sofra is a restaurant operations dashboard with an API architecture. The repository includes administration for restaurants, orders, clients, offers, transactions, payment methods, users and roles.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://github.com/mohamedelfert/sofra" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pcard" data-project data-cat="Healthcare">
+            <div class="pcard-top"><span class="pill p-kind">Historical project</span><span class="pcard-cat">Healthcare</span></div>
+            <h4 class="p-title">Blood Bank System</h4>
+            <p>A blood donation application with donation requests, blood-type filters, a public website, REST APIs and an admin dashboard.</p>
+            <div class="stack p-tags"><span>Laravel 7</span><span>REST APIs</span><span>MySQL</span></div>
+            <div class="detail" hidden>Built during backend training at Ipda3 Tech using Laravel 7. The application combines REST APIs, an admin dashboard and a public website. Its repository includes donation requests, blood-type filtering, client profiles, articles, and administrative user and role management.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://github.com/mohamedelfert/blood_bank" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pcard" data-project data-cat="Real estate">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Real estate</span></div>
+            <h4 class="p-title">Bayut / Dubizzle Property Feed</h4>
+            <p>A modular Laravel 12 REST API that produces XML property feeds for Bayut and Dubizzle.</p>
+            <div class="stack p-tags"><span>Laravel 12</span><span>REST API</span><span>XML feeds</span></div>
+            <div class="detail" hidden>Personal project: a modular Laravel 12 REST API with XML feed generation for the Bayut and Dubizzle property portals.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="pcard" data-project data-cat="Business systems">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Business systems</span></div>
+            <h4 class="p-title">Google Calendar Integration</h4>
+            <p>Two-way Google Calendar synchronization using webhooks and queued jobs.</p>
+            <div class="stack p-tags"><span>Laravel</span><span>Webhooks</span><span>Queues</span></div>
+            <div class="detail" hidden>Personal project: a Google Calendar integration with two-way sync, driven by webhooks and queued background jobs.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="pcard" data-project data-cat="Business systems">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Business systems</span></div>
+            <h4 class="p-title">Point of Sale (POS)</h4>
+            <p>A point-of-sale system with role-based access control and sales reporting.</p>
+            <div class="stack p-tags"><span>Laravel 8</span><span>RBAC</span><span>Reporting</span></div>
+            <div class="detail" hidden>Personal project: a Laravel 8 point-of-sale system with role-based access control and sales reporting.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="pcard" data-project data-cat="Business systems">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Business systems</span></div>
+            <h4 class="p-title">Invoicing System</h4>
+            <p>An invoicing application with attachments and Excel export.</p>
+            <div class="stack p-tags"><span>Laravel 7</span><span>Attachments</span><span>Excel export</span></div>
+            <div class="detail" hidden>Personal project: a Laravel 7 invoicing system supporting attachments and Excel export.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="pcard" data-project data-cat="Food &amp; commerce">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Food &amp; commerce</span></div>
+            <h4 class="p-title">E-commerce with Stripe &amp; PayPal</h4>
+            <p>An e-commerce application with Stripe and PayPal payment integrations.</p>
+            <div class="stack p-tags"><span>Laravel 7</span><span>Stripe</span><span>PayPal</span></div>
+            <div class="detail" hidden>Personal project: a Laravel 7 e-commerce application with Stripe and PayPal payment integrations.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="pcard" data-project data-cat="Food &amp; commerce">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Food &amp; commerce</span></div>
+            <h4 class="p-title">eFood</h4>
+            <p>A Laravel food-platform repository with an admin entry point, payment flows and mobile payment endpoints.</p>
+            <div class="stack p-tags"><span>Laravel</span><span>Payments</span><span>Backend</span></div>
+            <div class="detail" hidden>The eFood repository includes an administrative dashboard entry point, mobile payment routes, payment success and failure flows, and a Paymob callback integration. This overview describes the available repository scope rather than claiming every feature was authored from scratch.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://github.com/mohamedelfert/efood" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pcard" data-project data-cat="Education">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Education</span></div>
+            <h4 class="p-title">School Management System</h4>
+            <p>A multi-role school platform for administrators, teachers, students and parents, with online classes.</p>
+            <div class="stack p-tags"><span>Laravel 7</span><span>Livewire</span><span>Zoom</span><span>Multilingual</span></div>
+            <div class="detail" hidden>A personal Laravel 7 school management project with administrator, teacher, student and parent roles, Livewire, Zoom integration and multilingual support. Repository routes cover student and teacher records, grades, attendance, fees, exams and online classes.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://github.com/mohamedelfert/school_system" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="pcard" data-project data-cat="Healthcare">
+            <div class="pcard-top"><span class="pill p-kind">Personal project</span><span class="pcard-cat">Healthcare</span></div>
+            <h4 class="p-title">Hospital System</h4>
+            <p>A Laravel healthcare website with doctor discovery, specialties, schedules and appointment reservations.</p>
+            <div class="stack p-tags"><span>Laravel</span><span>Reservations</span><span>Doctor search</span></div>
+            <div class="detail" hidden>The Hospital repository includes a public healthcare website with doctor search, specialties, schedules, appointment reservation submission and lookup, contact forms and maintenance-mode handling. This overview is limited to the available repository scope.</div>
+            <div class="pcard-actions"><button class="text-link" type="button" data-open>Details <span aria-hidden="true">+</span></button><a class="text-link p-link" href="https://github.com/mohamedelfert/hospital" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ABOUT -->
     <section class="section container" id="about" aria-labelledby="about-title">
-      <p class="eyebrow reveal">01 — About</p>
+      <p class="eyebrow reveal">02 — About</p>
       <div class="split">
         <h2 id="about-title" class="display reveal">Business requirements, built into <em>dependable</em> systems.</h2>
         <div class="prose reveal">
@@ -98,7 +273,7 @@
 
     <!-- EXPERTISE -->
     <section class="section container" id="expertise" aria-labelledby="exp-title">
-      <p class="eyebrow reveal">02 — Technical expertise</p>
+      <p class="eyebrow reveal">03 — Technical expertise</p>
       <h2 id="exp-title" class="display reveal">The toolkit behind <em>the systems.</em></h2>
       <div class="skills">
         <article class="skill reveal"><h3>Backend development</h3><p>PHP · Laravel · REST APIs · Eloquent ORM · OOP · MVC</p></article>
@@ -113,7 +288,7 @@
 
     <!-- EXPERIENCE -->
     <section class="section container" id="experience" aria-labelledby="xp-title">
-      <p class="eyebrow reveal">03 — Experience</p>
+      <p class="eyebrow reveal">04 — Experience</p>
       <h2 id="xp-title" class="display reveal">From junior to senior, <em>on one product line.</em></h2>
 
       <div class="career reveal" aria-label="Career progression at 8X CRM">
@@ -156,82 +331,6 @@
       </div>
     </section>
 
-    <!-- WORK -->
-    <section class="section container" id="work" aria-labelledby="work-title">
-      <p class="eyebrow reveal">04 — Selected work</p>
-      <div class="work-head">
-        <h2 id="work-title" class="display reveal">Real systems, <em>presented responsibly.</em></h2>
-        <p class="aside reveal">Company work is described at a high level to respect confidentiality. Diagrams are illustrative, not screenshots.</p>
-      </div>
-
-      <!-- 8X Business: feature -->
-      <article class="project project-feature reveal" aria-labelledby="p-business">
-        <div class="project-text">
-          <div class="project-tags"><span class="pill pill-dark">Internal business platform</span><span class="pill pill-dark">Professional experience</span></div>
-          <h3 id="p-business">8X Business</h3>
-          <p>An internal platform that digitizes manual business processes and connects departments in one system. My work is backend development across subscription management, billing, customer health and reporting workflows.</p>
-          <ul class="dot-list"><li>Subscription lifecycle and renewals</li><li>Billing, invoices and payment tracking</li><li>Customer health and reporting</li></ul>
-          <div class="stack"><span>PHP</span><span>Laravel</span><span>Redis</span><span>Workflows</span></div>
-          <a class="text-link on-dark" href="https://business.8worx.com/" target="_blank" rel="noreferrer">Visit business.8worx.com <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="dept-map" role="img" aria-label="Diagram: six departments (Customer Success, Renewals, Help Desk, Sales, Accounting, Operations) share one platform core covering subscriptions, billing, customer health and reporting">
-          <ul class="dept-list" aria-hidden="true">
-            <li>Customer Success</li><li>Renewals</li><li>Help Desk</li><li>Sales</li><li>Accounting</li><li>Operations</li>
-          </ul>
-          <div class="dept-core" aria-hidden="true"><b>Platform core</b><span>Subscriptions</span><span>Billing</span><span>Customer health</span><span>Reporting</span></div>
-        </div>
-      </article>
-
-      <div class="project-row">
-        <!-- 8X CRM -->
-        <article class="project project-crm reveal" aria-labelledby="p-crm">
-          <div class="project-tags"><span class="pill">Company product</span><span class="pill">Professional experience</span></div>
-          <h3 id="p-crm">8X CRM</h3>
-          <p>A multi-tenant CRM product. I develop backend features and modules, APIs and business logic, and handle production support and customer-requested functionality.</p>
-          <ol class="module-index" aria-label="Areas I work on in 8X CRM">
-            <li><span>01</span>Custom Fields</li>
-            <li><span>02</span>REST APIs &amp; business logic</li>
-            <li><span>03</span>Role-based access control</li>
-            <li><span>04</span>Production support</li>
-          </ol>
-          <div class="stack"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>RBAC</span></div>
-          <a class="text-link" href="https://8x.8xcrm.net/" target="_blank" rel="noreferrer">Visit 8x.8xcrm.net <span aria-hidden="true">↗</span></a>
-        </article>
-
-        <!-- MnHna -->
-        <article class="project project-mnhna reveal" aria-labelledby="p-mnhna">
-          <div class="project-tags"><span class="pill">Historical project</span><span class="pill">Real-estate platform</span></div>
-          <h3 id="p-mnhna">MnHna</h3>
-          <p>Built the backend of a real-estate platform. The project was later continued by other developers.</p>
-          <dl class="contrib">
-            <div><dt>Data</dt><dd>Database schema design</dd></div>
-            <div><dt>Backend</dt><dd>Development, REST APIs, business logic</dd></div>
-            <div><dt>Delivery</dt><dd>Deployment</dd></div>
-          </dl>
-          <div class="stack"><span>PHP</span><span>Laravel</span><span>MySQL</span><span>REST API</span></div>
-          <a class="text-link" href="https://mnhna.com/home" target="_blank" rel="noreferrer">Visit mnhna.com <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
-
-      <!-- Personal + earlier projects -->
-      <div class="more reveal">
-        <div class="more-head"><h3>Personal projects</h3><a class="text-link" href="https://github.com/mohamedelfert" target="_blank" rel="noreferrer">View GitHub <span aria-hidden="true">↗</span></a></div>
-        <ul class="more-list">
-          <li><span class="pill">Personal</span><b>Bayut / Dubizzle Property Feed</b><span>Laravel 12 · Modular REST API · XML feeds</span></li>
-          <li><span class="pill">Personal</span><b>Google Calendar Integration</b><span>Two-way sync · Webhooks · Queued jobs</span></li>
-          <li><span class="pill">Personal</span><b>Point of Sale (POS)</b><span>Laravel 8 · RBAC · Sales reporting</span></li>
-          <li><span class="pill">Personal</span><b>Invoicing System</b><span>Laravel 7 · Attachments · Excel export</span></li>
-          <li><span class="pill">Personal</span><b>E-commerce with Stripe &amp; PayPal</b><span>Laravel 7 · Payment integrations</span></li>
-          <li><span class="pill">Personal</span><b>School Management System</b><span>Laravel 7 · Livewire · Zoom integration</span></li>
-        </ul>
-        <div class="more-head more-head-2"><h3>Earlier professional and training projects</h3></div>
-        <ul class="more-list">
-          <li><span class="pill">Historical</span><b>TasSystem (800 SAT)</b><span>Booking, scheduling, PayTabs payments</span></li>
-          <li><span class="pill">Historical</span><b>Blood Bank System (Ipda3 Tech)</b><span>Laravel 7 · REST APIs · Admin dashboard</span></li>
-          <li><span class="pill">Historical</span><b>Sofra dashboard (Ipda3 Tech)</b><span>Restaurant operations dashboard</span></li>
-        </ul>
-      </div>
-    </section>
 
     <!-- EDUCATION -->
     <section class="section container" id="education" aria-labelledby="edu-title">
@@ -254,6 +353,7 @@
         <p class="contact-lead reveal">I’m open to Senior PHP / Laravel roles and to conversations about CRM, billing and integration work.</p>
         <div class="contact-actions reveal">
           <a class="button button-lime magnetic" href="mailto:mohamedelfert@yahoo.com">Email me <span aria-hidden="true">↗</span></a>
+          <button class="button button-ghost" type="button" id="copy-email" data-email="mohamedelfert@yahoo.com">Copy email address</button>
           <a class="button button-ghost" href="https://wa.me/201153225410" target="_blank" rel="noreferrer">WhatsApp <span aria-hidden="true">↗</span></a>
           <a class="button button-ghost" href="assets/cv/Mohamed-Elfert-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
         </div>
@@ -274,6 +374,20 @@
     <span>Senior Backend Developer — PHP / Laravel</span>
     <a href="#top">Back to top ↑</a>
   </footer>
+
+  <dialog id="project-dialog" aria-labelledby="dlg-title">
+    <div class="dlg">
+      <div class="dlg-top"><span class="pill" id="dlg-kind"></span><button class="theme-toggle" type="button" id="dlg-close" aria-label="Close project details"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+      <h2 id="dlg-title"></h2>
+      <p id="dlg-text"></p>
+      <figure class="gallery" id="dlg-gallery" hidden>
+        <img id="dlg-img" alt="" width="1400" height="687">
+        <div class="gallery-controls"><button type="button" id="dlg-prev" class="button button-ghost">← Previous</button><span id="dlg-count" aria-live="polite"></span><button type="button" id="dlg-next" class="button button-ghost">Next →</button></div>
+      </figure>
+      <div class="stack" id="dlg-tags"></div>
+      <div class="dlg-link" id="dlg-link"></div>
+    </div>
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>
